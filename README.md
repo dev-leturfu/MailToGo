@@ -59,12 +59,15 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 - **Tous vos comptes** : Gmail et Google Workspace, Outlook.com, Hotmail, Live, Microsoft 365 et tout compte IMAP/SMTP. Saisissez votre adresse, MailToGo trouve les réglages tout seul.
 - **Connexion sécurisée** à Google et Microsoft sur leur page officielle : MailToGo ne voit jamais votre mot de passe.
 - **Boîte de réception unifiée**, conversations, boîte Prioritaire, catégories en couleur, indicateurs de suivi, importance.
-- **Recherche instantanée** par expéditeur, objet ou contenu, dans un dossier, un compte ou partout.
-- **Règles et actions rapides** : classez, catégorisez et transférez automatiquement, regroupez plusieurs gestes en un clic, bloquez les expéditeurs indésirables.
+- **Recherche instantanée** par expéditeur, objet ou contenu, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
+- **Règles et actions rapides** : classez, catégorisez et transférez automatiquement, regroupez plusieurs gestes en un clic, bloquez un expéditeur ou tout son domaine d'un seul clic au survol d'un message, et retrouvez une adresse en un instant dans la liste des expéditeurs bloqués.
 - **Réponses d'absence** pour un ou plusieurs comptes, réglées directement chez Gmail, Microsoft, o2switch et les hébergeurs cPanel ou les serveurs Sieve : elles partent même quand votre PC est éteint.
 - **Un message dans sa propre fenêtre** (ou incrusté dans MailToGo, au choix) : double-cliquez pour le lire, et répondez depuis la même fenêtre.
 - **Signatures, modèles, papier à lettres**, accusés de lecture, impression et enregistrement en PDF.
-- **Notifications Windows** pour chaque nouveau message, avec le **son de votre choix** (MP3, WAV, AAC…), et compteur des non lus sur l'icône de la barre des tâches.
+- **Alertes de nouveaux messages** avec l'aperçu et le **son de votre choix** (MP3, WAV, AAC…), et des **boutons d'action** : supprimer, marquer comme lu, indicateur, archiver, bloquer l'expéditeur ou son domaine, répondre ou transférer, sans même ouvrir MailToGo. Compteur des non lus sur l'icône de la barre des tâches.
+- **Liens sans piège** : en survolant un lien, son adresse s'affiche avant de cliquer. Clic droit dans un message pour ouvrir ou copier un lien, enregistrer une image ou rechercher le texte sélectionné.
+- **Rapide, même sur un serveur lent** : le message que vous ouvrez passe avant tout le reste, et le texte des gros messages s'affiche tout de suite, leurs pièces jointes juste après. Les copies gardées sur le PC et plus utilisées sont effacées toutes seules pour ne pas encombrer le disque.
+- **Démarrage avec Windows** si vous le souhaitez, discrètement près de l'horloge : les alertes arrivent dès l'ouverture de la session.
 
 ## Écrire sans rien perdre
 
@@ -77,6 +80,10 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 - **Brouillons modifiables** directement dans le volet de lecture.
 - **Annuler l'envoi** : 10 secondes pour rattraper un message parti trop vite (réglable jusqu'à 5 minutes).
 - **Glissez un fichier** dans le message : joint en pièce jointe ou inséré dans le texte, au choix.
+- **Images à la bonne taille** : agrandissez ou réduisez une image à la souris, ou d'un clic (petite, moyenne, grande, pleine largeur) ; elle ne dépasse jamais l'écran d'un téléphone.
+- **Liens en un clic** (Ctrl+K), et les adresses tapées deviennent des liens toutes seules.
+- **Bouton « Texte brut »** pour enlever d'un coup tout le style du texte sélectionné, et collage en texte seul si vous le préférez.
+- **Correcteur d'orthographe** qui suit la langue de MailToGo (français, anglais, espagnol, allemand, italien, portugais, russe et arabe).
 - **Sans Internet**, vos messages attendent dans la boîte d'envoi et partent dès le retour de la connexion.
 
 ## Vos projets en tableaux
@@ -102,7 +109,7 @@ Blocs-notes, sections, pages et sous-pages, comme dans un classeur. **Titres, li
 | Calendrier | Contacts |
 |---|---|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/calendrier-sombre.webp"><img src="docs/calendrier.webp" alt="Calendrier de MailToGo"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/contacts-sombre.webp"><img src="docs/contacts.webp" alt="Contacts de MailToGo"></picture> |
-| Vues jour, semaine de travail, semaine, mois et planification. Rendez-vous répétitifs, réunions, **rappels avec notification**, import et export `.ics`, **synchronisé avec Google Agenda et Outlook**. | Carnet d'adresses complet en vues Personnes, Cartes, Liste ou Téléphone, **synchronisé avec votre téléphone**. Import `.vcf`, **saisie automatique** des destinataires, écrire ou planifier une réunion en un clic. |
+| Vues jour, semaine de travail, semaine, mois et planification. Rendez-vous répétitifs, réunions, **rappels avec notification**, **déplacés ou allongés à la souris**, une couleur par calendrier, catégories, filtre et recherche, description mise en forme et pièces jointes. Un **double-clic sur un fichier `.ics`** l'ajoute à l'agenda. **Synchronisé avec Google Agenda et Outlook**. | Carnet d'adresses complet en vues Personnes, Cartes, Liste ou Téléphone, **synchronisé avec votre téléphone**. Import `.vcf`, **saisie automatique** des destinataires, écrire ou planifier une réunion en un clic. |
 
 ## Vos contacts synchronisés avec votre téléphone
 
@@ -128,6 +135,8 @@ Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Li
 - Ce que MailToGo ne gère pas (couleur, visioconférence, pièces jointes) reste intact dans Google Agenda et Outlook.
 - Une série modifiée depuis un de ses jours garde ses dates ; vous pouvez supprimer un seul jour d'une série.
 - Les agendas partagés en **lecture seule** (jours fériés, anniversaires) sont reçus et s'ouvrent en consultation.
+- **Google Meet et Microsoft Teams** : ajoutez une visioconférence à un rendez-vous, le lien est créé tout de suite (Rejoindre, Copier le lien). Avec Google, les invitations partent de Google Agenda et chacun répond Oui, Non ou Peut-être. Teams demande un compte Microsoft 365 professionnel ou scolaire.
+- Les heures des invitations venues d'un autre fuseau horaire sont converties correctement.
 - Une invitation reçue d'un autre organisateur n'est jamais renvoyée à sa place, et si Google ou Microsoft redemande votre autorisation, un clic sur **Reconnecter** suffit, sans doublons.
 
 **Rien ne change sans votre accord** : avant chaque synchronisation que vous lancez, MailToGo montre le compte, les agendas choisis et la liste de ce qui va être ajouté, modifié ou supprimé de chaque côté, puis attend votre confirmation. Ensuite, la synchronisation se fait **toute seule**, au rythme que vous choisissez pour chaque compte (de 5 minutes à une fois par jour, ou seulement à la demande ; 15 minutes par défaut), et peu après chaque modification ; si elle devait supprimer plusieurs rendez-vous d'un coup, elle s'arrête et vous demande votre accord.
@@ -155,7 +164,9 @@ Tout se règle dans le menu **Affichage** : présentation de la liste, conversat
 ## Vos données restent chez vous
 
 - **Aucun serveur MailToGo** : tout est stocké sur votre PC. Le développeur ne reçoit, ne voit et ne conserve aucune de vos données.
-- **Mots de passe et autorisations chiffrés** par Windows ; connexions toujours chiffrées.
+- **Mots de passe et autorisations chiffrés** par Windows ; connexions toujours chiffrées, et jamais de mot de passe envoyé en clair.
+- **Certificat de chaque serveur mémorisé** : s'il change sans raison (Wi-Fi public piégé, par exemple), la connexion est bloquée avant l'envoi du mot de passe.
+- **Messages piégés neutralisés** : aucun script ne s'exécute, et un avertissement s'affiche avant d'ouvrir une pièce jointe à risque (.exe, .bat, .js…).
 - **Ni publicité, ni statistiques d'utilisation, ni intelligence artificielle** qui lirait vos messages.
 - Images à distance et **pixels de suivi** bloquables dans les options.
 - Accès Google et Microsoft limité à la messagerie : vos contacts et votre agenda seulement si vous activez leur synchronisation, jamais vos fichiers.
@@ -181,7 +192,7 @@ Recherche manuelle : **Outils > Rechercher des mises à jour**. Désactivable da
 ## Installer MailToGo
 
 1. **Téléchargez** l'installateur `MailToGo-Setup-….exe` de la [dernière version](https://github.com/dev-leturfu/MailToGo/releases/latest) (rubrique *Assets*).
-2. **Lancez-le** : il s'affiche dans la langue de Windows, rien d'autre à installer.
+2. **Lancez-le** : il s'affiche dans la langue de Windows, propose un raccourci sur le bureau, et rien d'autre à installer.
 3. **Ajoutez vos comptes** : saisissez votre adresse, MailToGo s'occupe du reste. Pour Gmail et Outlook.com, connectez-vous sur la page officielle de Google ou de Microsoft.
 
 Gratuit · Windows 10 et 11 (64 bits) · Aucune inscription · Aucune carte bancaire
@@ -220,6 +231,11 @@ Dans **Contacts**, cliquez sur **Relier un téléphone…** dans le volet de gau
 <details><summary><b>Puis-je synchroniser mon calendrier avec Google Agenda ou Outlook ?</b></summary>
 
 Oui, avec un ou plusieurs comptes Google ou Microsoft. Dans **Calendrier**, cliquez sur **Synchroniser avec Google ou Outlook** dans le volet de gauche, choisissez le service, le compte puis les agendas. MailToGo vous montre ce qui va changer et attend votre confirmation.
+</details>
+
+<details><summary><b>MailToGo peut-il démarrer avec Windows ?</b></summary>
+
+Oui : **Fichier > Options > Générales > Démarrage**. MailToGo s'ouvre alors réduit près de l'horloge, relève le courrier et affiche les alertes ; un clic sur son icône ouvre la fenêtre.
 </details>
 
 <details><summary><b>Comment changer le thème ou la langue ?</b></summary>
