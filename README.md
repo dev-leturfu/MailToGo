@@ -60,7 +60,8 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 - **Connexion sécurisée** à Google et Microsoft sur leur page officielle : MailToGo ne voit jamais votre mot de passe.
 - **Boîte de réception unifiée**, conversations, boîte Prioritaire, catégories en couleur, **dossiers en couleur**, indicateurs de suivi, importance.
 - **Recherche instantanée** par expéditeur, objet, contenu ou **nom de pièce jointe**, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
-- **Ctrl+Z / Ctrl+Y** pour annuler ou refaire une suppression, un déplacement, un archivage ; **Ctrl+C, Ctrl+X, Ctrl+V** pour copier, couper et coller des messages d'un dossier à l'autre.
+- **Annuler / Rétablir partout** : les flèches ↶ ↷ en haut de la fenêtre (ou **Ctrl+Z / Ctrl+Y**) annulent ou refont la dernière action, dans le courrier comme dans l'agenda, les contacts, les tâches et les notes ; **Ctrl+C, Ctrl+X, Ctrl+V** pour copier, couper et coller des messages d'un dossier à l'autre.
+- **Zoom à la molette** : Ctrl + molette agrandit le texte d'un message, en lecture comme en rédaction.
 - **Règles et actions rapides** : classez, catégorisez et transférez automatiquement, regroupez plusieurs gestes en un clic, bloquez un expéditeur ou tout son domaine d'un seul clic au survol d'un message, et retrouvez une adresse en un instant dans la liste des expéditeurs bloqués.
 - **Réponses d'absence** pour un ou plusieurs comptes, réglées directement chez Gmail, Microsoft, o2switch et les hébergeurs cPanel ou les serveurs Sieve : elles partent même quand votre PC est éteint.
 - **Un message dans sa propre fenêtre** (ou incrusté dans MailToGo, au choix) : double-cliquez pour le lire, et répondez depuis la même fenêtre.
