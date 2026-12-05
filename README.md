@@ -58,8 +58,9 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 
 - **Tous vos comptes** : Gmail et Google Workspace, Outlook.com, Hotmail, Live, Microsoft 365 et tout compte IMAP/SMTP. Saisissez votre adresse, MailToGo trouve les réglages tout seul.
 - **Connexion sécurisée** à Google et Microsoft sur leur page officielle : MailToGo ne voit jamais votre mot de passe.
-- **Boîte de réception unifiée**, conversations, boîte Prioritaire, catégories en couleur, indicateurs de suivi, importance.
-- **Recherche instantanée** par expéditeur, objet ou contenu, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
+- **Boîte de réception unifiée**, conversations, boîte Prioritaire, catégories en couleur, **dossiers en couleur**, indicateurs de suivi, importance.
+- **Recherche instantanée** par expéditeur, objet, contenu ou **nom de pièce jointe**, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
+- **Ctrl+Z / Ctrl+Y** pour annuler ou refaire une suppression, un déplacement, un archivage ; **Ctrl+C, Ctrl+X, Ctrl+V** pour copier, couper et coller des messages d'un dossier à l'autre.
 - **Règles et actions rapides** : classez, catégorisez et transférez automatiquement, regroupez plusieurs gestes en un clic, bloquez un expéditeur ou tout son domaine d'un seul clic au survol d'un message, et retrouvez une adresse en un instant dans la liste des expéditeurs bloqués.
 - **Réponses d'absence** pour un ou plusieurs comptes, réglées directement chez Gmail, Microsoft, o2switch et les hébergeurs cPanel ou les serveurs Sieve : elles partent même quand votre PC est éteint.
 - **Un message dans sa propre fenêtre** (ou incrusté dans MailToGo, au choix) : double-cliquez pour le lire, et répondez depuis la même fenêtre.
@@ -141,6 +142,17 @@ Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Li
 
 **Rien ne change sans votre accord** : avant chaque synchronisation que vous lancez, MailToGo montre le compte, les agendas choisis et la liste de ce qui va être ajouté, modifié ou supprimé de chaque côté, puis attend votre confirmation. Ensuite, la synchronisation se fait **toute seule**, au rythme que vous choisissez pour chaque compte (de 5 minutes à une fois par jour, ou seulement à la demande ; 15 minutes par défaut), et peu après chaque modification ; si elle devait supprimer plusieurs rendez-vous d'un coup, elle s'arrête et vous demande votre accord.
 
+## Votre IA dans MailToGo (MCP)
+
+**Claude** (application Claude et Claude Code), **Codex** (l'agent de ChatGPT), Cursor et les autres IA compatibles **MCP** peuvent travailler directement avec MailToGo : « résume l'e-mail que j'ai ouvert », « quels messages sont restés sans réponse depuis 48 heures ? », « fais le bilan de mes échanges avec ce fournisseur », « classe les e-mails de la semaine », « prépare une réponse », « ajoute ce rendez-vous à mon calendrier »…
+
+- **Désactivé par défaut**, à activer dans **Fichier > Options > Intelligence artificielle**. En l'activant, tous les droits sont cochés : décochez ce que vous ne voulez pas.
+- Vous choisissez **les comptes**, l'agenda et les contacts que l'IA peut voir, et **ce qu'elle a le droit de faire** : ranger, préparer des brouillons, envoyer, supprimer, créer des rendez-vous et des contacts.
+- **« Demander ma confirmation »**, droit par droit : MailToGo vous montre alors chaque action avant de la faire (« L'IA veut archiver 3 messages », « L'IA veut préparer une réponse »…) et attend votre accord. **Par défaut, l'envoi et la suppression demandent toujours votre accord** (« Envoyer », « Ouvrir pour modifier », « Ne pas envoyer »). Ce que l'IA range s'annule avec **Ctrl+Z**.
+- **Installation en un clic** : « Installer dans Claude Desktop » (extension MailToGo), « Installer dans Claude Code », « Installer dans Codex ». Relancez ensuite l'IA. La configuration est aussi à copier pour les autres IA.
+- Les conversations de ChatGPT ne peuvent pas utiliser un serveur installé sur le PC : utilisez **Codex**, l'agent inclus dans ChatGPT.
+- **Seules les IA de votre PC** peuvent se connecter, avec la clé de MailToGo ; les pages web sont refusées. L'IA reste celle de votre abonnement : MailToGo n'envoie rien à un service d'IA de lui-même.
+
 ## Clair ou sombre, à votre goût
 
 **10 thèmes** (Nuit, Graphite, Océan, Forêt, Blanc, Rose, Lavande, Sable, Menthe, Indigo vif), ou celui de Windows qui passe tout seul du clair au sombre. Les messages peuvent aussi s'afficher sur fond sombre.
@@ -167,7 +179,7 @@ Tout se règle dans le menu **Affichage** : présentation de la liste, conversat
 - **Mots de passe et autorisations chiffrés** par Windows ; connexions toujours chiffrées, et jamais de mot de passe envoyé en clair.
 - **Certificat de chaque serveur mémorisé** : s'il change sans raison (Wi-Fi public piégé, par exemple), la connexion est bloquée avant l'envoi du mot de passe.
 - **Messages piégés neutralisés** : aucun script ne s'exécute, et un avertissement s'affiche avant d'ouvrir une pièce jointe à risque (.exe, .bat, .js…).
-- **Ni publicité, ni statistiques d'utilisation, ni intelligence artificielle** qui lirait vos messages.
+- **Ni publicité, ni statistiques d'utilisation, ni intelligence artificielle intégrée** qui lirait vos messages : une IA n'y a accès que si vous l'autorisez (voir « Votre IA dans MailToGo »).
 - Images à distance et **pixels de suivi** bloquables dans les options.
 - Accès Google et Microsoft limité à la messagerie : vos contacts et votre agenda seulement si vous activez leur synchronisation, jamais vos fichiers.
 
