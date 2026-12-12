@@ -4,6 +4,11 @@
 
 <h1 align="center">MailToGo by LeTurfu</h1>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/boite-unifiee-sombre.webp">
+  <img src="docs/boite-unifiee.webp" alt="Fenêtre principale de MailToGo : boîte de réception unifiée de deux comptes">
+</picture>
+
 <p align="center">
   <b>Tous vos e-mails dans une seule fenêtre. Et ils restent chez vous.</b><br>
   La messagerie gratuite pour Windows qui réunit Gmail, Outlook.com et tous vos comptes,<br>
@@ -24,11 +29,6 @@
   <a href="https://leturfu.com/mailtogo/">Site officiel</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/boite-unifiee-sombre.webp">
-  <img src="docs/boite-unifiee.webp" alt="Fenêtre principale de MailToGo : boîte de réception unifiée de deux comptes">
-</picture>
-
 ---
 
 ## Pourquoi MailToGo ?
@@ -45,21 +45,23 @@
 
 ---
 
-## Votre journée en un coup d'œil
+## Fonctionnalités
 
-En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non lus** compte par compte, **éléments à suivre** (en retard, pour aujourd'hui), **agenda du jour** avec le prochain rendez-vous, et **boîte d'envoi**. Un clic sur une carte vous y emmène.
+### Votre journée en un coup d'œil
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/resume-sombre.webp">
   <img src="docs/resume.webp" alt="Cartes de résumé de MailToGo">
 </picture>
 
-## Une messagerie complète
+En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non lus** compte par compte, **éléments à suivre** (en retard, pour aujourd'hui), **agenda du jour** avec le prochain rendez-vous, et **boîte d'envoi**. Un clic sur une carte vous y emmène.
+
+### Une messagerie complète
 
 - **Tous vos comptes** : Gmail et Google Workspace, Outlook.com, Hotmail, Live, Microsoft 365 et tout compte IMAP/SMTP. Saisissez votre adresse, MailToGo trouve les réglages tout seul.
 - **Connexion sécurisée** à Google et Microsoft sur leur page officielle : MailToGo ne voit jamais votre mot de passe.
 - **Boîte de réception unifiée**, conversations, boîte Prioritaire, catégories en couleur, **dossiers en couleur**, indicateurs de suivi, importance.
-- **Recherche instantanée** par expéditeur, objet, contenu ou **nom de pièce jointe**, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
+- **Recherche instantanée** par expéditeur, objet, contenu ou **nom ou type de pièce jointe**, dans un dossier, un compte ou partout, sans se soucier des accents (« reunion » trouve « Réunion »).
 - **Annuler / Rétablir partout** : les flèches ↶ ↷ en haut de la fenêtre (ou **Ctrl+Z / Ctrl+Y**) annulent ou refont la dernière action, dans le courrier comme dans l'agenda, les contacts, les tâches et les notes ; **Ctrl+C, Ctrl+X, Ctrl+V** pour copier, couper et coller des messages d'un dossier à l'autre.
 - **Zoom à la molette** : Ctrl + molette agrandit le texte d'un message, en lecture comme en rédaction.
 - **Règles et actions rapides** : classez, catégorisez et transférez automatiquement, regroupez plusieurs gestes en un clic, bloquez un expéditeur ou tout son domaine d'un seul clic au survol d'un message, et retrouvez une adresse en un instant dans la liste des expéditeurs bloqués.
@@ -71,7 +73,18 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 - **Rapide, même sur un serveur lent** : le message que vous ouvrez passe avant tout le reste, et le texte des gros messages s'affiche tout de suite, leurs pièces jointes juste après. Les copies gardées sur le PC et plus utilisées sont effacées toutes seules pour ne pas encombrer le disque.
 - **Démarrage avec Windows** si vous le souhaitez, discrètement près de l'horloge : les alertes arrivent dès l'ouverture de la session.
 
-## Écrire sans rien perdre
+### Retrouver un message par sa pièce jointe
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/recherche-pj-sombre.webp">
+  <img src="docs/recherche-pj.webp" alt="Recherche avancée de MailToGo avec le choix « Type de pièce jointe » réglé sur PDF">
+</picture>
+
+La **recherche avancée** (Ctrl+Maj+F) propose un choix **« Type de pièce jointe »** : PDF, images, documents Word ou OpenDocument, tableurs, présentations, archives, audio, vidéos, invitations (.ics), fiches de contact (.vcf), e-mails joints ou textes. « Autre extension… » accepte vos propres extensions (par exemple `dwg, psd`).
+
+Le même filtre se tape dans la barre de recherche : `pj:pdf`, `pj:images`, `pj:tableur`, `pj:xlsx,dwg`… (`pj:oui` et `pj:non` fonctionnent toujours).
+
+### Écrire sans rien perdre
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/redaction-sombre.webp">
@@ -88,7 +101,7 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 - **Correcteur d'orthographe** qui suit la langue de MailToGo (français, anglais, espagnol, allemand, italien, portugais, russe et arabe).
 - **Sans Internet**, vos messages attendent dans la boîte d'envoi et partent dès le retour de la connexion.
 
-## Vos projets en tableaux
+### Vos projets en tableaux
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/taches-sombre.webp">
@@ -97,7 +110,7 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 
 Organisez votre travail comme sur un tableau de cartes : **plusieurs projets**, une colonne par étape, des **étiquettes en couleur**, des **échéances**, une priorité et des **listes d'étapes**. Les tâches en retard sont signalées, et un message à traiter devient une carte d'un simple **glisser-déposer**. Vues Tableau, Liste ou Calendrier.
 
-## Un vrai bloc-notes
+### Un vrai bloc-notes
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/notes-sombre.webp">
@@ -106,14 +119,14 @@ Organisez votre travail comme sur un tableau de cartes : **plusieurs projets**, 
 
 Blocs-notes, sections, pages et sous-pages, comme dans un classeur. **Titres, listes, tableaux, images, fichiers et liens**, balises **À faire, Important, Question**, recherche dans toutes les notes, **historique des versions** et export en PDF ou en HTML.
 
-## Calendrier et contacts
+### Calendrier et contacts
 
 | Calendrier | Contacts |
 |---|---|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/calendrier-sombre.webp"><img src="docs/calendrier.webp" alt="Calendrier de MailToGo"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/contacts-sombre.webp"><img src="docs/contacts.webp" alt="Contacts de MailToGo"></picture> |
 | Vues jour, semaine de travail, semaine, mois et planification. Rendez-vous répétitifs, réunions, **rappels avec notification**, **déplacés ou allongés à la souris**, une couleur par calendrier, catégories, filtre et recherche, description mise en forme et pièces jointes. Un **double-clic sur un fichier `.ics`** l'ajoute à l'agenda. **Synchronisé avec Google Agenda et Outlook**. | Carnet d'adresses complet en vues Personnes, Cartes, Liste ou Téléphone, **synchronisé avec votre téléphone**. Import `.vcf`, **saisie automatique** des destinataires, écrire ou planifier une réunion en un clic. |
 
-## Vos contacts synchronisés avec votre téléphone
+### Vos contacts synchronisés avec votre téléphone
 
 Reliez le carnet d'adresses de votre téléphone et retrouvez les mêmes contacts partout : un contact ajouté, modifié ou supprimé d'un côté l'est aussi de l'autre.
 
@@ -129,7 +142,7 @@ Ensuite, la synchronisation se fait **toute seule** toutes les 15 minutes et peu
 
 Dans le volet de gauche des Contacts : **Tous les contacts**, ceux qui sont **sur ce PC uniquement**, et un dossier par compte synchronisé, chacun avec son nombre de contacts.
 
-## Votre agenda synchronisé avec Google Agenda et Outlook
+### Votre agenda synchronisé avec Google Agenda et Outlook
 
 Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Live, Microsoft 365) et choisissez les agendas à synchroniser (principal, Famille, Jours fériés…) : un rendez-vous ajouté, modifié ou supprimé d'un côté l'est aussi de l'autre. Chaque agenda a son propre calendrier dans MailToGo, que vous affichez ou masquez d'une case à cocher.
 
@@ -143,7 +156,7 @@ Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Li
 
 **Rien ne change sans votre accord** : avant chaque synchronisation que vous lancez, MailToGo montre le compte, les agendas choisis et la liste de ce qui va être ajouté, modifié ou supprimé de chaque côté, puis attend votre confirmation. Ensuite, la synchronisation se fait **toute seule**, au rythme que vous choisissez pour chaque compte (de 5 minutes à une fois par jour, ou seulement à la demande ; 15 minutes par défaut), et peu après chaque modification ; si elle devait supprimer plusieurs rendez-vous d'un coup, elle s'arrête et vous demande votre accord.
 
-## Votre IA dans MailToGo (MCP)
+### Votre IA dans MailToGo (MCP)
 
 **Claude** (application Claude et Claude Code), **Codex** (l'agent de ChatGPT), Cursor et les autres IA compatibles **MCP** peuvent travailler directement avec MailToGo : « résume l'e-mail que j'ai ouvert », « quels messages sont restés sans réponse depuis 48 heures ? », « fais le bilan de mes échanges avec ce fournisseur », « classe les e-mails de la semaine », « prépare une réponse », « ajoute ce rendez-vous à mon calendrier »…
 
@@ -154,7 +167,7 @@ Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Li
 - Les conversations de ChatGPT ne peuvent pas utiliser un serveur installé sur le PC : utilisez **Codex**, l'agent inclus dans ChatGPT.
 - **Seules les IA de votre PC** peuvent se connecter, avec la clé de MailToGo ; les pages web sont refusées. L'IA reste celle de votre abonnement : MailToGo n'envoie rien à un service d'IA de lui-même.
 
-## Clair ou sombre, à votre goût
+### Clair ou sombre, à votre goût
 
 **10 thèmes** (Nuit, Graphite, Océan, Forêt, Blanc, Rose, Lavande, Sable, Menthe, Indigo vif), ou celui de Windows qui passe tout seul du clair au sombre. Les messages peuvent aussi s'afficher sur fond sombre.
 
@@ -170,11 +183,11 @@ Tout se règle dans le menu **Affichage** : présentation de la liste, conversat
   <img src="docs/themes.webp" alt="Menu Affichage de MailToGo ouvert sur la liste des thèmes">
 </picture>
 
-## Dans votre langue
+### Dans votre langue
 
 **Français, English, Español, Deutsch, Italiano, Português, Русский, العربية** (affichée de droite à gauche) **et 中文**. Par défaut, MailToGo prend la langue de Windows ; l'installateur aussi.
 
-## Vos données restent chez vous
+### Vos données restent chez vous
 
 - **Aucun serveur MailToGo** : tout est stocké sur votre PC. Le développeur ne reçoit, ne voit et ne conserve aucune de vos données.
 - **Mots de passe et autorisations chiffrés** par Windows ; connexions toujours chiffrées, et jamais de mot de passe envoyé en clair.
@@ -186,15 +199,15 @@ Tout se règle dans le menu **Affichage** : présentation de la liste, conversat
 
 Tous les détails : [règles de confidentialité](https://leturfu.com/mailtogo/confidentialite.html).
 
-## Vous quittez Outlook ? Emportez tout
+### Vous quittez Outlook ? Emportez tout
 
 Au premier lancement, MailToGo propose d'importer **en une fois** ce que vous avez dans Outlook classique : calendrier, contacts, tâches, notes, catégories et leurs couleurs, règles, signatures et liste de vos comptes. Rien n'est modifié dans Outlook.
 
-## Changer de PC sans rien perdre
+### Changer de PC sans rien perdre
 
 **Fichier > Exporter toute la configuration** : comptes, réglages, calendrier, contacts, tâches, notes, règles et signatures dans un seul fichier `.mtgbackup`. Sur le nouveau PC, **Fichier > Importer une configuration**, et vos messages se retéléchargent tout seuls. Les mots de passe n'y figurent que si vous protégez la sauvegarde par un mot de passe (chiffrement AES-256).
 
-## Toujours à jour, en un clic
+### Toujours à jour, en un clic
 
 MailToGo vérifie au démarrage, puis une fois par jour, si une nouvelle version est publiée ici. Il vous la propose avec la liste des nouveautés ; **en un clic**, il la télécharge, vérifie son intégrité, l'installe et se rouvre. Vos comptes, messages et réglages sont conservés.
 
@@ -202,13 +215,24 @@ Recherche manuelle : **Outils > Rechercher des mises à jour**. Désactivable da
 
 ---
 
-## Installer MailToGo
+## Technologies
+
+- **Electron 33** et **React 18** (interface compilée avec Vite), pour Windows 10 et 11 (64 bits).
+- Messagerie **IMAP / SMTP** (ImapFlow, Nodemailer, Mailparser), connexion **OAuth 2** à Google et Microsoft.
+- Agenda et contacts : **iCalendar (.ics)**, **vCard (.vcf)**, CardDAV, Google Agenda et Outlook.
+- Mots de passe et autorisations chiffrés par **Windows (DPAPI)** ; sauvegarde chiffrée en AES-256.
+- Accès des IA par le protocole **MCP** (Model Context Protocol), désactivé par défaut.
+- Installateur **NSIS** en 9 langues ; mise à jour intégrée depuis les Releases de ce dépôt, avec vérification de la taille et de l'empreinte SHA-256.
+
+## Téléchargement / Accès
 
 1. **Téléchargez** l'installateur `MailToGo-Setup-….exe` de la [dernière version](https://github.com/dev-leturfu/MailToGo/releases/latest) (rubrique *Assets*).
 2. **Lancez-le** : il s'affiche dans la langue de Windows, propose un raccourci sur le bureau, et rien d'autre à installer.
 3. **Ajoutez vos comptes** : saisissez votre adresse, MailToGo s'occupe du reste. Pour Gmail et Outlook.com, connectez-vous sur la page officielle de Google ou de Microsoft.
 
 Gratuit · Windows 10 et 11 (64 bits) · Aucune inscription · Aucune carte bancaire
+
+> **Avertissement de Windows SmartScreen** : l'installateur n'est pas signé numériquement, Windows peut donc afficher « Windows a protégé votre ordinateur » au premier lancement. Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Téléchargez MailToGo uniquement depuis la [page des versions](https://github.com/dev-leturfu/MailToGo/releases/latest) de ce dépôt : l'empreinte SHA-256 de chaque installateur y est affichée.
 
 <p align="center">
   <a href="https://github.com/dev-leturfu/MailToGo/releases/latest"><b>⬇ Télécharger MailToGo</b></a>
@@ -270,6 +294,30 @@ Retirez le compte dans **Comptes > Paramètres des comptes** : sa copie locale e
 - L'import Outlook demande Outlook classique (pas le nouvel Outlook).
 
 *Captures réalisées avec des données d'exemple : tous les noms, adresses et contenus sont fictifs.*
+
+## Historique des versions
+
+- **2.1.10** — Recherche par type de pièce jointe
+  - Recherche avancée : choix « Type de pièce jointe » (PDF, images, tableurs, archives…) ou extension libre.
+  - Barre de recherche : `pj:pdf`, `pj:images`, `pj:xlsx,dwg`…
+  - Correction : la case « Avec pièces jointes » décochée n'écarte plus les messages qui en ont ; « Nouvelle recherche » vide tous les champs.
+- **2.1.9** — Sécurité : contrôle complet et renforcement
+  - Nettoyage renforcé du contenu des e-mails et règle de sécurité de la fenêtre (Content-Security-Policy).
+  - Accès des IA : clé chiffrée par Windows, accord demandé avant tout envoi vers une adresse jamais utilisée.
+  - Journaux : adresses des correspondants masquées par défaut.
+- **2.1.8** — Expéditeurs bloqués
+  - Blocage vérifié à chaque synchronisation de la Boîte de réception et du Courrier indésirable.
+  - Un double Ctrl+Entrée très rapide n'envoie plus le message deux fois.
+- **2.1.7** — Corrections des sixième et septième bêta-tests
+  - Dossier renommé ou déplacé : favoris, couleurs et actions rapides suivent.
+  - Clavier dans le bandeau, clic rapide par liste, signatures et catégories renommées correctement.
+  - Réunions : annulation envoyée aux participants retirés ou à la suppression.
+- **2.1.6** — Corrections du cinquième bêta-test
+  - Boîte d'envoi : un message programmé n'est plus jamais perdu et peut être modifié.
+  - « Enregistrer toutes les pièces jointes » n'écrase plus un fichier du même nom.
+  - Groupes de contacts proposés pendant la saisie des destinataires.
+
+Toutes les versions et leurs notes complètes : [page des Releases](https://github.com/dev-leturfu/MailToGo/releases).
 
 ## Licence
 
