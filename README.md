@@ -5,8 +5,8 @@
 <h1 align="center">MailToGo by LeTurfu</h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/boite-unifiee-sombre.webp">
-  <img src="docs/boite-unifiee.webp" alt="Fenêtre principale de MailToGo : boîte de réception unifiée de deux comptes">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/00-apercu-sombre.png">
+  <img src="docs/screenshots/00-apercu.png" alt="Fenêtre principale de MailToGo : boîte de réception unifiée de deux comptes">
 </picture>
 
 <p align="center">
@@ -50,13 +50,15 @@
 ### Votre journée en un coup d'œil
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/resume-sombre.webp">
-  <img src="docs/resume.webp" alt="Cartes de résumé de MailToGo">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/01-resume-sombre.png">
+  <img src="docs/screenshots/01-resume.png" alt="Cartes de résumé de MailToGo">
 </picture>
 
 En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non lus** compte par compte, **éléments à suivre** (en retard, pour aujourd'hui), **agenda du jour** avec le prochain rendez-vous, et **boîte d'envoi**. Un clic sur une carte vous y emmène.
 
 ### Une messagerie complète
+
+<img src="docs/screenshots/02-messagerie.png" alt="Boîte de réception de MailToGo avec un message ouvert dans le volet de lecture">
 
 - **Tous vos comptes** : Gmail et Google Workspace, Outlook.com, Hotmail, Live, Microsoft 365 et tout compte IMAP/SMTP. Saisissez votre adresse, MailToGo trouve les réglages tout seul.
 - **Connexion sécurisée** à Google et Microsoft sur leur page officielle : MailToGo ne voit jamais votre mot de passe.
@@ -76,8 +78,8 @@ En haut de la fenêtre, quatre cartes résument ce qui compte : **messages non l
 ### Retrouver un message par sa pièce jointe
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/recherche-pj-sombre.webp">
-  <img src="docs/recherche-pj.webp" alt="Recherche avancée de MailToGo avec le choix « Type de pièce jointe » réglé sur PDF">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/03-recherche-pj-sombre.png">
+  <img src="docs/screenshots/03-recherche-pj.png" alt="Recherche avancée de MailToGo avec le choix « Type de pièce jointe » réglé sur PDF">
 </picture>
 
 La **recherche avancée** (Ctrl+Maj+F) propose un choix **« Type de pièce jointe »** : PDF, images, documents Word ou OpenDocument, tableurs, présentations, archives, audio, vidéos, invitations (.ics), fiches de contact (.vcf), e-mails joints ou textes. « Autre extension… » accepte vos propres extensions (par exemple `dwg, psd`).
@@ -87,8 +89,8 @@ Le même filtre se tape dans la barre de recherche : `pj:pdf`, `pj:images`, `pj:
 ### Écrire sans rien perdre
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/redaction-sombre.webp">
-  <img src="docs/redaction.webp" alt="Fenêtre de rédaction de MailToGo avec deux pièces jointes">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/04-redaction-sombre.png">
+  <img src="docs/screenshots/04-redaction.png" alt="Fenêtre de rédaction de MailToGo avec deux pièces jointes">
 </picture>
 
 - Bouton **« Enregistrer le brouillon »**, et une question avant de fermer un message non envoyé.
@@ -104,8 +106,8 @@ Le même filtre se tape dans la barre de recherche : `pj:pdf`, `pj:images`, `pj:
 ### Vos projets en tableaux
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/taches-sombre.webp">
-  <img src="docs/taches.webp" alt="Tâches de MailToGo organisées en tableau">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/05-taches-sombre.png">
+  <img src="docs/screenshots/05-taches.png" alt="Tâches de MailToGo organisées en tableau">
 </picture>
 
 Organisez votre travail comme sur un tableau de cartes : **plusieurs projets**, une colonne par étape, des **étiquettes en couleur**, des **échéances**, une priorité et des **listes d'étapes**. Les tâches en retard sont signalées, et un message à traiter devient une carte d'un simple **glisser-déposer**. Vues Tableau, Liste ou Calendrier.
@@ -113,18 +115,29 @@ Organisez votre travail comme sur un tableau de cartes : **plusieurs projets**, 
 ### Un vrai bloc-notes
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/notes-sombre.webp">
-  <img src="docs/notes.webp" alt="Bloc-notes de MailToGo avec un compte rendu de réunion">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/06-notes-sombre.png">
+  <img src="docs/screenshots/06-notes.png" alt="Bloc-notes de MailToGo avec un compte rendu de réunion">
 </picture>
 
 Blocs-notes, sections, pages et sous-pages, comme dans un classeur. **Titres, listes, tableaux, images, fichiers et liens**, balises **À faire, Important, Question**, recherche dans toutes les notes, **historique des versions** et export en PDF ou en HTML.
 
-### Calendrier et contacts
+### Calendrier
 
-| Calendrier | Contacts |
-|---|---|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/calendrier-sombre.webp"><img src="docs/calendrier.webp" alt="Calendrier de MailToGo"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/contacts-sombre.webp"><img src="docs/contacts.webp" alt="Contacts de MailToGo"></picture> |
-| Vues jour, semaine de travail, semaine, mois et planification. Rendez-vous répétitifs, réunions, **rappels avec notification**, **déplacés ou allongés à la souris**, une couleur par calendrier, catégories, filtre et recherche, description mise en forme et pièces jointes. Un **double-clic sur un fichier `.ics`** l'ajoute à l'agenda. **Synchronisé avec Google Agenda et Outlook**. | Carnet d'adresses complet en vues Personnes, Cartes, Liste ou Téléphone, **synchronisé avec votre téléphone**. Import `.vcf`, **saisie automatique** des destinataires, écrire ou planifier une réunion en un clic. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/07-calendrier-sombre.png">
+  <img src="docs/screenshots/07-calendrier.png" alt="Calendrier de MailToGo en vue semaine de travail">
+</picture>
+
+Vues jour, semaine de travail, semaine, mois et planification. Rendez-vous répétitifs, réunions, **rappels avec notification**, **déplacés ou allongés à la souris**, une couleur par calendrier, catégories, filtre et recherche, description mise en forme et pièces jointes. Un **double-clic sur un fichier `.ics`** l'ajoute à l'agenda. **Synchronisé avec Google Agenda et Outlook**.
+
+### Contacts
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/08-contacts-sombre.png">
+  <img src="docs/screenshots/08-contacts.png" alt="Contacts de MailToGo avec la fiche d’un contact">
+</picture>
+
+Carnet d'adresses complet en vues Personnes, Cartes, Liste ou Téléphone, **synchronisé avec votre téléphone**. Import `.vcf`, **saisie automatique** des destinataires, écrire ou planifier une réunion en un clic.
 
 ### Vos contacts synchronisés avec votre téléphone
 
@@ -173,14 +186,14 @@ Reliez **un ou plusieurs comptes Google ou Microsoft** (Outlook.com, Hotmail, Li
 
 | Thème clair (Blanc) | Thème sombre (Nuit) |
 |---|---|
-| <img src="docs/boite-unifiee.webp" alt="MailToGo avec le thème clair Blanc"> | <img src="docs/boite-unifiee-sombre.webp" alt="MailToGo avec le thème sombre Nuit"> |
-| <img src="docs/taches.webp" alt="Tâches avec le thème clair"> | <img src="docs/taches-sombre.webp" alt="Tâches avec le thème sombre"> |
+| <img src="docs/screenshots/00-apercu.png" alt="MailToGo avec le thème clair Blanc"> | <img src="docs/screenshots/00-apercu-sombre.png" alt="MailToGo avec le thème sombre Nuit"> |
+| <img src="docs/screenshots/05-taches.png" alt="Tâches avec le thème clair"> | <img src="docs/screenshots/05-taches-sombre.png" alt="Tâches avec le thème sombre"> |
 
 Tout se règle dans le menu **Affichage** : présentation de la liste, conversations, volet de lecture, cartes de résumé, taille de l'interface, thème et langue.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/themes-sombre.webp">
-  <img src="docs/themes.webp" alt="Menu Affichage de MailToGo ouvert sur la liste des thèmes">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/themes-sombre.png">
+  <img src="docs/screenshots/themes.png" alt="Menu Affichage de MailToGo ouvert sur la liste des thèmes">
 </picture>
 
 ### Dans votre langue
