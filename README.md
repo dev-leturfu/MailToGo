@@ -310,6 +310,10 @@ Retirez le compte dans **Comptes > Paramètres des comptes** : sa copie locale e
 
 ## Historique des versions
 
+- **2.1.12** — Corrections : notes, tâches et rendez-vous répétés
+  - Notes : une page rouverte juste après avoir été écrite affiche bien son dernier contenu.
+  - Tâches : le curseur va directement dans la première sous-tâche.
+  - Rendez-vous répétés importés ou synchronisés : le dernier jour n'est plus oublié, et « toutes les 2 semaines » tombe sur la bonne semaine.
 - **2.1.11** — Corrections après bêta-test
   - Boîte d'envoi : un message ne part plus deux fois ; un refus du serveur arrête l'envoi et s'affiche.
   - Calendrier : vue Planification sans doublons, ouverte au début de la journée ; contacts : adresses vérifiées.
@@ -325,10 +329,6 @@ Retirez le compte dans **Comptes > Paramètres des comptes** : sa copie locale e
 - **2.1.8** — Expéditeurs bloqués
   - Blocage vérifié à chaque synchronisation de la Boîte de réception et du Courrier indésirable.
   - Un double Ctrl+Entrée très rapide n'envoie plus le message deux fois.
-- **2.1.7** — Corrections des sixième et septième bêta-tests
-  - Dossier renommé ou déplacé : favoris, couleurs et actions rapides suivent.
-  - Clavier dans le bandeau, clic rapide par liste, signatures et catégories renommées correctement.
-  - Réunions : annulation envoyée aux participants retirés ou à la suppression.
 
 Toutes les versions et leurs notes complètes : [page des Releases](https://github.com/dev-leturfu/MailToGo/releases).
 
