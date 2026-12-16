@@ -310,6 +310,10 @@ Retirez le compte dans **Comptes > Paramètres des comptes** : sa copie locale e
 
 ## Historique des versions
 
+- **2.1.11** — Corrections après bêta-test
+  - Boîte d'envoi : un message ne part plus deux fois ; un refus du serveur arrête l'envoi et s'affiche.
+  - Calendrier : vue Planification sans doublons, ouverte au début de la journée ; contacts : adresses vérifiées.
+  - Règles plus fiables ; affichage en arabe corrigé.
 - **2.1.10** — Recherche par type de pièce jointe
   - Recherche avancée : choix « Type de pièce jointe » (PDF, images, tableurs, archives…) ou extension libre.
   - Barre de recherche : `pj:pdf`, `pj:images`, `pj:xlsx,dwg`…
@@ -325,10 +329,6 @@ Retirez le compte dans **Comptes > Paramètres des comptes** : sa copie locale e
   - Dossier renommé ou déplacé : favoris, couleurs et actions rapides suivent.
   - Clavier dans le bandeau, clic rapide par liste, signatures et catégories renommées correctement.
   - Réunions : annulation envoyée aux participants retirés ou à la suppression.
-- **2.1.6** — Corrections du cinquième bêta-test
-  - Boîte d'envoi : un message programmé n'est plus jamais perdu et peut être modifié.
-  - « Enregistrer toutes les pièces jointes » n'écrase plus un fichier du même nom.
-  - Groupes de contacts proposés pendant la saisie des destinataires.
 
 Toutes les versions et leurs notes complètes : [page des Releases](https://github.com/dev-leturfu/MailToGo/releases).
 
